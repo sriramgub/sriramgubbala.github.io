@@ -3,237 +3,316 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sriram Gubbala | Financial Analyst &amp; FP&amp;A Systems</title>
+  <title>Sriram Gubbala | Financial Systems &amp; FP&amp;A Studio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div>
-        <h1 class="brand">Sriram Gubbala</h1>
-        <div class="subtitle">Financial Analyst at Visa · Ex-Standard Chartered · M.S. Information Systems, CSU Fullerton</div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/sriramgubbala" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="mailto:sriramgubbala@mycvcareer.com">Email</a>
-        <button class="btn" onclick="toggleTheme()">Twilight / Daylight</button>
-      </div>
-    </header>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
 
-    <section class="hero-card">
-      <img src="docs/profile-hero-banner.png" alt="Sriram Gubbala Illustrated Skyline Banner" style="width:100%; border-radius:14px; margin-bottom:20px; display:block;">
-      <div class="proj-cat">FP&amp;A · Commercial Finance · Financial Automation</div>
-      <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;">Audit-Grade Financial Models &amp; Analytics Systems</h2>
-      <p>
-        I build deterministic Python and SQL engines for corporate finance: integrated three-statement stress models,
-        payment unit-cost variance bridges, Power BI DAX-to-SQL parity checks, and automated month-end close controls.
-      </p>
-    </section>
+  <main class="scene">
+    <section class="hero-stage">
+      <div class="glass-window">
+        <nav class="glass-nav">
+          <div class="brand-dot">
+            <span class="pearl-mini"></span>
+            <span>Sriram Gubbala</span>
+          </div>
+          <div class="nav-links">
+            <a href="#craft">Skill Craft</a>
+            <a href="#projects">Projects</a>
+            <a href="https://github.com/sriramgubbala" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:sriramgubbala@mycvcareer.com">Contact</a>
+            <button class="liquid-btn" style="padding:6px 14px;font-size:0.78rem;" onclick="toggleTheme()">Twilight / Daylight</button>
+          </div>
+        </nav>
 
-    <h2 class="section-title">Skill Blocks</h2>
-    <section class="skills-grid">
-      <div class="card skill-card">
-        <h3>FP&amp;A &amp; Strategy</h3>
-        <div class="chips">
-          <span class="chip">3-Statement LRP</span>
-          <span class="chip">AOP Consolidation</span>
-          <span class="chip">PVM Bridges</span>
-          <span class="chip">Forecast Bias</span>
-          <span class="chip">Headcount Planning</span>
-        </div>
-      </div>
-      <div class="card skill-card">
-        <h3>BI, SQL &amp; Lineage</h3>
-        <div class="chips">
-          <span class="chip">SQL &amp; SQLite</span>
-          <span class="chip">Power BI &amp; DAX</span>
-          <span class="chip">Alteryx Prep Diff</span>
-          <span class="chip">KPI Governance</span>
-          <span class="chip">Claim Verification</span>
-        </div>
-      </div>
-      <div class="card skill-card">
-        <h3>Close &amp; Controls</h3>
-        <div class="chips">
-          <span class="chip">GL Accrual Cutoff</span>
-          <span class="chip">Cost Allocation</span>
-          <span class="chip">CapEx &amp; D&amp;A</span>
-          <span class="chip">Covenant Gating</span>
-          <span class="chip">Subledger Tie-Out</span>
-        </div>
-      </div>
-      <div class="card skill-card">
-        <h3>Unit Economics &amp; Code</h3>
-        <div class="chips">
-          <span class="chip">Python 3.11+</span>
-          <span class="chip">Cohort NRR &amp; LTV:CAC</span>
-          <span class="chip">Payment Economics</span>
-          <span class="chip">GitHub Actions CI</span>
-          <span class="chip">Interactive Explorers</span>
+        <img class="hero-banner-img" src="docs/profile-hero-banner.png" alt="Sriram Gubbala Pixel-Art Twilight Skyline Banner">
+
+        <div class="hero-layout">
+          <div>
+            <h1 class="hero-title">FINANCIAL SYSTEMS,<br>BUILT TO TIE OUT.</h1>
+            <p class="hero-sub">
+              Financial Analyst at Visa (ex-Standard Chartered, M.S. Information Systems CSUF) designing
+              deterministic FP&amp;A models, three-statement stress engines, SQL/DAX parity checks, and automated close controls.
+            </p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a class="liquid-btn primary" href="#projects">Explore Work &rarr;</a>
+              <a class="liquid-btn" href="mailto:sriramgubbala@mycvcareer.com">Get in Touch</a>
+            </div>
+          </div>
+
+          <aside class="floating-rail" aria-label="Quick focus jump">
+            <a class="rail-pill" href="#projects" onclick="jumpFilter('FP&A & Planning')">
+              <span class="rail-icon">01</span>
+              <span class="rail-label">FP&amp;A &amp; LRP</span>
+            </a>
+            <a class="rail-pill" href="#projects" onclick="jumpFilter('BI & Data Lineage')">
+              <span class="rail-icon">02</span>
+              <span class="rail-label">SQL &amp; DAX BI</span>
+            </a>
+            <a class="rail-pill" href="#projects" onclick="jumpFilter('Close & Controls')">
+              <span class="rail-icon">03</span>
+              <span class="rail-label">Close Controls</span>
+            </a>
+          </aside>
         </div>
       </div>
     </section>
 
-    <h2 class="section-title">Featured Projects</h2>
-    <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterProjects('All', this)">All</button>
-      <button class="filter-btn" onclick="filterProjects('FP&A & Planning', this)">FP&amp;A &amp; Planning</button>
-      <button class="filter-btn" onclick="filterProjects('Unit Economics', this)">Unit Economics</button>
-      <button class="filter-btn" onclick="filterProjects('BI & Data Lineage', this)">BI &amp; Data Lineage</button>
-      <button class="filter-btn" onclick="filterProjects('Close & Controls', this)">Close &amp; Controls</button>
-    </div>
+    <section class="spatial-deck" id="craft">
+      <div class="spotlight-trio">
+        <a class="spot-card" href="https://sriramgubbala.github.io/lrp-three-statement-stress-engine/" target="_blank" rel="noopener">
+          <span class="spot-dot"></span>
+          <div>
+            <div class="spot-glyph">3S</div>
+            <div class="spot-title">LRP 3-STATEMENT</div>
+            <div class="spot-meta">5Y Stress &amp; Covenants</div>
+          </div>
+          <div class="spot-arrow">&rarr;</div>
+        </a>
+        <a class="spot-card" href="https://sriramgubbala.github.io/payment-unit-cost-variance-bridge/" target="_blank" rel="noopener">
+          <span class="spot-dot"></span>
+          <div>
+            <div class="spot-glyph">PV</div>
+            <div class="spot-title">PAYMENT BRIDGE</div>
+            <div class="spot-meta">Volume · Mix · Rate</div>
+          </div>
+          <div class="spot-arrow">&rarr;</div>
+        </a>
+        <a class="spot-card" href="https://sriramgubbala.github.io/dax-sql-kpi-parity-referee/" target="_blank" rel="noopener">
+          <span class="spot-dot"></span>
+          <div>
+            <div class="spot-glyph">BI</div>
+            <div class="spot-title">DAX-SQL PARITY</div>
+            <div class="spot-meta">Zero-Drift Governance</div>
+          </div>
+          <div class="spot-arrow">&rarr;</div>
+        </a>
+      </div>
 
-    <section class="projects-grid" id="projectsGrid">
-      <article class="card proj-card" data-cat="FP&A & Planning">
+      <div class="craft-panel">
+        <div class="craft-top">
+          <h2 class="craft-title">My Craft</h2>
+          <div class="craft-tabs">
+            <button class="craft-tab active" onclick="setCraft('finance', this)">Finance</button>
+            <button class="craft-tab" onclick="setCraft('data', this)">Data &amp; BI</button>
+            <button class="craft-tab" onclick="setCraft('code', this)">Automation</button>
+          </div>
+        </div>
+        <div class="meter-list" id="meterList"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2 class="section-title">Interactive Systems Gallery</h2>
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" onclick="filterProjects('All', this)">All</button>
+          <button class="filter-btn" onclick="filterProjects('FP&A & Planning', this)">FP&amp;A &amp; Planning</button>
+          <button class="filter-btn" onclick="filterProjects('Unit Economics', this)">Unit Economics</button>
+          <button class="filter-btn" onclick="filterProjects('BI & Data Lineage', this)">BI &amp; Data Lineage</button>
+          <button class="filter-btn" onclick="filterProjects('Close & Controls', this)">Close &amp; Controls</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+      <article class="proj-card" data-cat="FP&A & Planning">
         <div>
           <div class="proj-cat">FP&A & Planning</div>
           <h3 class="proj-title">LRP Three-Statement Stress Engine</h3>
           <p class="proj-desc">5-year linked IS, BS, and CF stress model with automatic revolver sweeps, bank covenant gates, and SQLite parity.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/lrp-three-statement-stress-engine/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/lrp-three-statement-stress-engine" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/lrp-three-statement-stress-engine/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/lrp-three-statement-stress-engine" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="Unit Economics">
+      <article class="proj-card" data-cat="Unit Economics">
         <div>
           <div class="proj-cat">Unit Economics</div>
           <h3 class="proj-title">Payment Unit Cost Variance Bridge</h3>
           <p class="proj-desc">Decomposes payment-rail unit cost variance across volume, mix, and rate drivers with deterministic reconciliation.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/payment-unit-cost-variance-bridge/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/payment-unit-cost-variance-bridge" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/payment-unit-cost-variance-bridge/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/payment-unit-cost-variance-bridge" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="BI & Data Lineage">
+      <article class="proj-card" data-cat="BI & Data Lineage">
         <div>
           <div class="proj-cat">BI & Data Lineage</div>
           <h3 class="proj-title">DAX-to-SQL KPI Parity Referee</h3>
           <p class="proj-desc">Detects silent Power BI DAX vs. SQL warehouse KPI definition drift before executive board reviews.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/dax-sql-kpi-parity-referee/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/dax-sql-kpi-parity-referee" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/dax-sql-kpi-parity-referee/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/dax-sql-kpi-parity-referee" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="FP&A & Planning">
+      <article class="proj-card" data-cat="FP&A & Planning">
         <div>
           <div class="proj-cat">FP&A & Planning</div>
           <h3 class="proj-title">AOP Consolidation Hierarchy Guard</h3>
           <p class="proj-desc">Guards Annual Operating Plan rollups against orphaned cost centers, double-counted eliminations, and hierarchy breaks.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/aop-consolidation-hierarchy-guard/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/aop-consolidation-hierarchy-guard" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/aop-consolidation-hierarchy-guard/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/aop-consolidation-hierarchy-guard" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="FP&A & Planning">
+      <article class="proj-card" data-cat="FP&A & Planning">
         <div>
           <div class="proj-cat">FP&A & Planning</div>
           <h3 class="proj-title">Forecast Bias Resolution Gate</h3>
           <p class="proj-desc">Audits directional forecast bias, WAPE drift, and sandbagging across rolling budget cycles.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/forecast-bias-resolution-gate/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/forecast-bias-resolution-gate" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/forecast-bias-resolution-gate/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/forecast-bias-resolution-gate" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="Close & Controls">
+      <article class="proj-card" data-cat="Close & Controls">
         <div>
           <div class="proj-cat">Close & Controls</div>
           <h3 class="proj-title">GL Accrual Cutoff Reconciler</h3>
           <p class="proj-desc">Catches month-end GL accrual cutoff errors, late-posted invoices, and subledger-to-GL breaks.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/gl-accrual-cutoff-reconciler/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/gl-accrual-cutoff-reconciler" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/gl-accrual-cutoff-reconciler/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/gl-accrual-cutoff-reconciler" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="Close & Controls">
+      <article class="proj-card" data-cat="Close & Controls">
         <div>
           <div class="proj-cat">Close & Controls</div>
           <h3 class="proj-title">Cost Allocation Waterfall Auditor</h3>
           <p class="proj-desc">Audits shared-services step-down cost allocations and pool tie-outs across business units.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/cost-allocation-waterfall-auditor/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/cost-allocation-waterfall-auditor" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/cost-allocation-waterfall-auditor/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/cost-allocation-waterfall-auditor" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="BI & Data Lineage">
+      <article class="proj-card" data-cat="BI & Data Lineage">
         <div>
           <div class="proj-cat">BI & Data Lineage</div>
           <h3 class="proj-title">Copilot Commentary Claim Verifier</h3>
           <p class="proj-desc">Verifies AI-drafted executive variance commentary line-by-line against audited financial tables.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/copilot-commentary-claim-verifier/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/copilot-commentary-claim-verifier" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/copilot-commentary-claim-verifier/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/copilot-commentary-claim-verifier" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="FP&A & Planning">
+      <article class="proj-card" data-cat="FP&A & Planning">
         <div>
           <div class="proj-cat">FP&A & Planning</div>
           <h3 class="proj-title">Headcount Ramp & Comp Forecaster</h3>
           <p class="proj-desc">Models hiring ramps, payroll tax caps, benefits load, and compensation variance bridges.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/headcount-ramp-comp-forecaster/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/headcount-ramp-comp-forecaster" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/headcount-ramp-comp-forecaster/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/headcount-ramp-comp-forecaster" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="BI & Data Lineage">
+      <article class="proj-card" data-cat="BI & Data Lineage">
         <div>
           <div class="proj-cat">BI & Data Lineage</div>
           <h3 class="proj-title">Alteryx Prep Lineage Diff</h3>
           <p class="proj-desc">Tracks ETL prep-graph schema shifts and formula lineage changes across finance data pipelines.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/alteryx-prep-lineage-diff/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/alteryx-prep-lineage-diff" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/alteryx-prep-lineage-diff/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/alteryx-prep-lineage-diff" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="Close & Controls">
+      <article class="proj-card" data-cat="Close & Controls">
         <div>
           <div class="proj-cat">Close & Controls</div>
           <h3 class="proj-title">CapEx/OpEx Depreciation Waterfall</h3>
           <p class="proj-desc">Automates capitalization policy splits, useful-life schedules, and monthly D&A roll-forwards.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/capex-opex-depreciation-waterfall/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/capex-opex-depreciation-waterfall" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/capex-opex-depreciation-waterfall/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/capex-opex-depreciation-waterfall" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
-      <article class="card proj-card" data-cat="Unit Economics">
+      <article class="proj-card" data-cat="Unit Economics">
         <div>
           <div class="proj-cat">Unit Economics</div>
           <h3 class="proj-title">Customer Cohort Profitability Cliff</h3>
           <p class="proj-desc">Isolates acquisition-vintage GM, NRR, LTV:CAC, and CAC payback cliffs masked by blended KPIs.</p>
         </div>
         <div class="proj-links">
-          <a class="btn btn-primary" href="https://sriramgubbala.github.io/customer-cohort-profitability-cliff/" target="_blank" rel="noopener">Live Explorer</a>
-          <a class="btn" href="https://github.com/sriramgubbala/customer-cohort-profitability-cliff" target="_blank" rel="noopener">Source Code</a>
+          <a class="liquid-btn primary" style="padding:8px 16px;font-size:0.82rem;" href="https://sriramgubbala.github.io/customer-cohort-profitability-cliff/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="liquid-btn" style="padding:8px 16px;font-size:0.82rem;" href="https://github.com/sriramgubbala/customer-cohort-profitability-cliff" target="_blank" rel="noopener">Source Code</a>
         </div>
       </article>
+      </div>
     </section>
 
     <footer class="footer">
       Sriram Gubbala · Financial Analyst · <a href="mailto:sriramgubbala@mycvcareer.com" style="color: var(--accent);">sriramgubbala@mycvcareer.com</a>
     </footer>
-  </div>
+  </main>
 
   <script>
+    const craftData = {
+      finance: [
+        { name: "3-Statement & LRP Stress Modeling", tag: "Core", pct: 96 },
+        { name: "AOP Consolidation & PVM Variance Bridges", tag: "Core", pct: 94 },
+        { name: "Cohort Unit Economics (NRR / LTV:CAC)", tag: "Applied", pct: 90 },
+        { name: "GL Accrual Cutoff & Close Controls", tag: "Controls", pct: 92 }
+      ],
+      data: [
+        { name: "SQL Warehouse & SQLite View Parity", tag: "Core", pct: 95 },
+        { name: "Power BI & DAX Governance", tag: "BI", pct: 92 },
+        { name: "Alteryx Prep Lineage & Diffing", tag: "ETL", pct: 88 },
+        { name: "Executive Commentary Verification", tag: "Audit", pct: 90 }
+      ],
+      code: [
+        { name: "Python 3.11+ Financial Engines", tag: "Stdlib", pct: 94 },
+        { name: "Deterministic CLI Audit Gates", tag: "Systems", pct: 93 },
+        { name: "GitHub Actions CI & Test Automation", tag: "CI/CD", pct: 95 },
+        { name: "Interactive Web Data Explorers", tag: "Visuals", pct: 91 }
+      ]
+    };
+
+    function setCraft(key, btn) {
+      document.querySelectorAll(".craft-tab").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      const list = document.getElementById("meterList");
+      list.innerHTML = craftData[key].map(item => `
+        <div>
+          <div class="meter-row-head">
+            <span class="meter-name">${item.name}</span>
+            <span class="meter-val">${item.tag}</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill" style="width:${item.pct}%;"></div></div>
+        </div>
+      `).join("");
+    }
+    setCraft("finance");
+
     function toggleTheme() {
       const root = document.documentElement;
       root.dataset.theme = root.dataset.theme === "light" ? "twilight" : "light";
     }
+
     function filterProjects(category, btn) {
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
+      if (btn) btn.classList.add("active");
       document.querySelectorAll(".proj-card").forEach(card => {
         card.style.display = (category === "All" || card.dataset.cat === category) ? "flex" : "none";
       });
+    }
+
+    function jumpFilter(category) {
+      const buttons = Array.from(document.querySelectorAll(".filter-btn"));
+      const match = buttons.find(b => b.textContent.trim() === category);
+      filterProjects(category, match);
     }
   </script>
 </body>
