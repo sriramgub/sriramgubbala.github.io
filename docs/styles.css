@@ -1,33 +1,33 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg-overlay: rgba(250, 238, 238, 0.56);
-  --card-bg: rgba(255, 250, 250, 0.80);
-  --card-border: rgba(124, 46, 71, 0.24);
-  --ink: #33101B;
-  --muted: #6C424F;
-  --accent: #5B162C;
-  --accent-soft: rgba(91, 22, 44, 0.10);
-  --btn-bg: #5B162C;
-  --btn-ink: #FDF6F6;
+  --bg-overlay: rgba(237, 235, 229, 0.56);
+  --card-bg: rgba(248, 246, 242, 0.82);
+  --card-border: rgba(98, 124, 107, 0.25);
+  --ink: #2F3D34;
+  --muted: #5F5A4E;
+  --accent: #627C6B;
+  --accent-soft: rgba(222, 206, 181, 0.45);
+  --btn-bg: #627C6B;
+  --btn-ink: #EDEBE5;
 }
 [data-theme="dark"] {
-  --bg-overlay: rgba(28, 10, 16, 0.78);
-  --card-bg: rgba(42, 16, 25, 0.82);
-  --card-border: rgba(217, 181, 181, 0.24);
-  --ink: #FAF0F0;
-  --muted: #DFC2C7;
-  --accent: #E6B8C1;
-  --accent-soft: rgba(230, 184, 193, 0.14);
-  --btn-bg: #D9A7B0;
-  --btn-ink: #2A0C16;
+  --bg-overlay: rgba(28, 36, 31, 0.78);
+  --card-bg: rgba(38, 48, 42, 0.82);
+  --card-border: rgba(222, 206, 181, 0.24);
+  --ink: #EDEBE5;
+  --muted: #C9C3B4;
+  --accent: #DECEB5;
+  --accent-soft: rgba(98, 124, 107, 0.34);
+  --btn-bg: #DECEB5;
+  --btn-ink: #253028;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
   font-family: 'Plus Jakarta Sans', sans-serif;
   color: var(--ink);
-  background: linear-gradient(var(--bg-overlay), var(--bg-overlay)), url('bg-burgundy-blush.jpg') center/cover fixed;
+  background: linear-gradient(var(--bg-overlay), var(--bg-overlay)), url('bg-eucalyptus-sage.jpg') center/cover fixed;
   min-height: 100vh;
   line-height: 1.55;
 }
