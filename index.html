@@ -16,7 +16,7 @@
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sriramgubbala" target="_blank" rel="noopener">GitHub</a>
         <a class="btn" href="mailto:sriramgubbala@mycvcareer.com">Email</a>
-        <button class="btn" onclick="toggleTheme()">Light / Dark</button>
+        <button class="btn" onclick="toggleTheme()">Twilight / Daylight</button>
       </div>
     </header>
 
@@ -226,7 +226,7 @@
   <script>
     function toggleTheme() {
       const root = document.documentElement;
-      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      root.dataset.theme = root.dataset.theme === "light" ? "twilight" : "light";
     }
     function filterProjects(category, btn) {
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
