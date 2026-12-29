@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sriram Gubbala | Financial Analyst &amp; FP&amp;A Systems</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div>
+        <h1 class="brand">Sriram Gubbala</h1>
+        <div class="subtitle">Financial Analyst at Visa · Ex-Standard Chartered · M.S. Information Systems, CSU Fullerton</div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/sriramgubbala" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:sriramgubbala@mycvcareer.com">Email</a>
+        <button class="btn" onclick="toggleTheme()">Light / Dark</button>
+      </div>
+    </header>
+
+    <section class="hero-card">
+      <div class="proj-cat">FP&amp;A · Commercial Finance · Financial Automation</div>
+      <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;">Audit-Grade Financial Models &amp; Analytics Systems</h2>
+      <p>
+        I build deterministic Python and SQL engines for corporate finance: integrated three-statement stress models,
+        payment unit-cost variance bridges, Power BI DAX-to-SQL parity checks, and automated month-end close controls.
+      </p>
+    </section>
+
+    <h2 class="section-title">Skill Blocks</h2>
+    <section class="skills-grid">
+      <div class="card skill-card">
+        <h3>FP&amp;A &amp; Strategy</h3>
+        <div class="chips">
+          <span class="chip">3-Statement LRP</span>
+          <span class="chip">AOP Consolidation</span>
+          <span class="chip">PVM Bridges</span>
+          <span class="chip">Forecast Bias</span>
+          <span class="chip">Headcount Planning</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h3>BI, SQL &amp; Lineage</h3>
+        <div class="chips">
+          <span class="chip">SQL &amp; SQLite</span>
+          <span class="chip">Power BI &amp; DAX</span>
+          <span class="chip">Alteryx Prep Diff</span>
+          <span class="chip">KPI Governance</span>
+          <span class="chip">Claim Verification</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h3>Close &amp; Controls</h3>
+        <div class="chips">
+          <span class="chip">GL Accrual Cutoff</span>
+          <span class="chip">Cost Allocation</span>
+          <span class="chip">CapEx &amp; D&amp;A</span>
+          <span class="chip">Covenant Gating</span>
+          <span class="chip">Subledger Tie-Out</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h3>Unit Economics &amp; Code</h3>
+        <div class="chips">
+          <span class="chip">Python 3.11+</span>
+          <span class="chip">Cohort NRR &amp; LTV:CAC</span>
+          <span class="chip">Payment Economics</span>
+          <span class="chip">GitHub Actions CI</span>
+          <span class="chip">Interactive Explorers</span>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProjects('All', this)">All</button>
+      <button class="filter-btn" onclick="filterProjects('FP&A & Planning', this)">FP&amp;A &amp; Planning</button>
+      <button class="filter-btn" onclick="filterProjects('Unit Economics', this)">Unit Economics</button>
+      <button class="filter-btn" onclick="filterProjects('BI & Data Lineage', this)">BI &amp; Data Lineage</button>
+      <button class="filter-btn" onclick="filterProjects('Close & Controls', this)">Close &amp; Controls</button>
+    </div>
+
+    <section class="projects-grid" id="projectsGrid">
+      <article class="card proj-card" data-cat="FP&A & Planning">
+        <div>
+          <div class="proj-cat">FP&A & Planning</div>
+          <h3 class="proj-title">LRP Three-Statement Stress Engine</h3>
+          <p class="proj-desc">5-year linked IS, BS, and CF stress model with automatic revolver sweeps, bank covenant gates, and SQLite parity.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/lrp-three-statement-stress-engine/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/lrp-three-statement-stress-engine" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="Unit Economics">
+        <div>
+          <div class="proj-cat">Unit Economics</div>
+          <h3 class="proj-title">Payment Unit Cost Variance Bridge</h3>
+          <p class="proj-desc">Decomposes payment-rail unit cost variance across volume, mix, and rate drivers with deterministic reconciliation.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/payment-unit-cost-variance-bridge/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/payment-unit-cost-variance-bridge" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="BI & Data Lineage">
+        <div>
+          <div class="proj-cat">BI & Data Lineage</div>
+          <h3 class="proj-title">DAX-to-SQL KPI Parity Referee</h3>
+          <p class="proj-desc">Detects silent Power BI DAX vs. SQL warehouse KPI definition drift before executive board reviews.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/dax-sql-kpi-parity-referee/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/dax-sql-kpi-parity-referee" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="FP&A & Planning">
+        <div>
+          <div class="proj-cat">FP&A & Planning</div>
+          <h3 class="proj-title">AOP Consolidation Hierarchy Guard</h3>
+          <p class="proj-desc">Guards Annual Operating Plan rollups against orphaned cost centers, double-counted eliminations, and hierarchy breaks.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/aop-consolidation-hierarchy-guard/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/aop-consolidation-hierarchy-guard" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="FP&A & Planning">
+        <div>
+          <div class="proj-cat">FP&A & Planning</div>
+          <h3 class="proj-title">Forecast Bias Resolution Gate</h3>
+          <p class="proj-desc">Audits directional forecast bias, WAPE drift, and sandbagging across rolling budget cycles.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/forecast-bias-resolution-gate/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/forecast-bias-resolution-gate" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="Close & Controls">
+        <div>
+          <div class="proj-cat">Close & Controls</div>
+          <h3 class="proj-title">GL Accrual Cutoff Reconciler</h3>
+          <p class="proj-desc">Catches month-end GL accrual cutoff errors, late-posted invoices, and subledger-to-GL breaks.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/gl-accrual-cutoff-reconciler/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/gl-accrual-cutoff-reconciler" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="Close & Controls">
+        <div>
+          <div class="proj-cat">Close & Controls</div>
+          <h3 class="proj-title">Cost Allocation Waterfall Auditor</h3>
+          <p class="proj-desc">Audits shared-services step-down cost allocations and pool tie-outs across business units.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/cost-allocation-waterfall-auditor/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/cost-allocation-waterfall-auditor" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="BI & Data Lineage">
+        <div>
+          <div class="proj-cat">BI & Data Lineage</div>
+          <h3 class="proj-title">Copilot Commentary Claim Verifier</h3>
+          <p class="proj-desc">Verifies AI-drafted executive variance commentary line-by-line against audited financial tables.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/copilot-commentary-claim-verifier/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/copilot-commentary-claim-verifier" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="FP&A & Planning">
+        <div>
+          <div class="proj-cat">FP&A & Planning</div>
+          <h3 class="proj-title">Headcount Ramp & Comp Forecaster</h3>
+          <p class="proj-desc">Models hiring ramps, payroll tax caps, benefits load, and compensation variance bridges.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/headcount-ramp-comp-forecaster/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/headcount-ramp-comp-forecaster" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="BI & Data Lineage">
+        <div>
+          <div class="proj-cat">BI & Data Lineage</div>
+          <h3 class="proj-title">Alteryx Prep Lineage Diff</h3>
+          <p class="proj-desc">Tracks ETL prep-graph schema shifts and formula lineage changes across finance data pipelines.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/alteryx-prep-lineage-diff/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/alteryx-prep-lineage-diff" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="Close & Controls">
+        <div>
+          <div class="proj-cat">Close & Controls</div>
+          <h3 class="proj-title">CapEx/OpEx Depreciation Waterfall</h3>
+          <p class="proj-desc">Automates capitalization policy splits, useful-life schedules, and monthly D&A roll-forwards.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/capex-opex-depreciation-waterfall/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/capex-opex-depreciation-waterfall" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+      <article class="card proj-card" data-cat="Unit Economics">
+        <div>
+          <div class="proj-cat">Unit Economics</div>
+          <h3 class="proj-title">Customer Cohort Profitability Cliff</h3>
+          <p class="proj-desc">Isolates acquisition-vintage GM, NRR, LTV:CAC, and CAC payback cliffs masked by blended KPIs.</p>
+        </div>
+        <div class="proj-links">
+          <a class="btn btn-primary" href="https://sriramgubbala.github.io/customer-cohort-profitability-cliff/" target="_blank" rel="noopener">Live Explorer</a>
+          <a class="btn" href="https://github.com/sriramgubbala/customer-cohort-profitability-cliff" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      Sriram Gubbala · Financial Analyst · <a href="mailto:sriramgubbala@mycvcareer.com" style="color: var(--accent);">sriramgubbala@mycvcareer.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    }
+    function filterProjects(category, btn) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll(".proj-card").forEach(card => {
+        card.style.display = (category === "All" || card.dataset.cat === category) ? "flex" : "none";
+      });
+    }
+  </script>
+</body>
+</html>
